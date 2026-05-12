@@ -36,3 +36,9 @@ This system helps small libraries:
 1. Open the project in Dev-C++ or VS Code
 2. Compile the `.cpp` file
 3. Run the program
+   ## My Team mates
+This was a group effort by:
+* Heran Tesfaye, Girmaye Bulto, Hanna Wondwosen, Mayaye Seifu, Hiba Abdulhamid, and me (Iman Mohammed).
+
+---
+
